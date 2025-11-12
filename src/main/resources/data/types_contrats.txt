@@ -1,0 +1,181 @@
+GUIDE DES TYPES DE CONTRATS DE TRAVAIL EN TUNISIE
+
+1. CONTRAT À DURÉE INDÉTERMINÉE (CDI)
+
+Définition :
+Contrat sans limitation de durée, qui constitue la forme normale de la relation de travail.
+
+Caractéristiques :
+- Pas de date de fin précise
+- Peut être rompu par l'une ou l'autre partie moyennant préavis
+- Offre la plus grande stabilité au travailleur
+- Peut débuter par une période d'essai
+
+Avantages pour le travailleur :
+- Stabilité de l'emploi
+- Accès facilité aux crédits bancaires
+- Droits à l'indemnité de licenciement après 2 ans
+- Protection contre le licenciement abusif
+
+Rupture :
+- Par démission du travailleur (avec préavis)
+- Par licenciement de l'employeur (avec préavis et motif valable)
+- Par accord mutuel
+- Pour faute grave (sans préavis)
+
+2. CONTRAT À DURÉE DÉTERMINÉE (CDD)
+
+Définition :
+Contrat conclu pour une durée précise, ne pouvant excéder 4 ans (renouvellements inclus).
+
+Cas d'utilisation légale :
+- Remplacement d'un travailleur absent
+- Accroissement temporaire d'activité
+- Travaux saisonniers
+- Projets temporaires
+
+Durée maximale :
+- 4 ans maximum, renouvellement compris
+- Si dépassement : transformation automatique en CDI
+
+Renouvellement :
+- Possible dans la limite de 4 ans
+- Doit être écrit et notifié avant l'expiration
+- Le silence vaut renouvellement tacite
+
+Fin du contrat :
+- À l'échéance prévue (pas de préavis nécessaire)
+- Par démission (avec préavis)
+- Pour faute grave
+- Par transformation en CDI
+
+Droits :
+- Mêmes droits qu'un CDI (salaire, congés, etc.)
+- Indemnité de fin de contrat possible (selon convention collective)
+
+3. CONTRAT D'APPRENTISSAGE
+
+Définition :
+Contrat visant à former un jeune à un métier tout en lui assurant une formation pratique.
+
+Conditions :
+- Âge : généralement entre 16 et 20 ans
+- Formation théorique obligatoire
+- Durée : 1 à 3 ans selon le métier
+- Rémunération progressive
+
+Rémunération :
+- Pourcentage du SMIG selon l'année d'apprentissage
+- 1ère année : 70% du SMIG
+- 2ème année : 80% du SMIG
+- 3ème année : 90% du SMIG
+
+Obligations de l'employeur :
+- Assurer la formation pratique
+- Permettre la formation théorique
+- Verser la rémunération prévue
+- Délivrer une attestation de fin d'apprentissage
+
+4. CONTRAT À TEMPS PARTIEL
+
+Définition :
+Contrat dont la durée de travail est inférieure à la durée légale (48h/semaine).
+
+Caractéristiques :
+- Peut être à durée indéterminée ou déterminée
+- Durée de travail précisée dans le contrat
+- Rémunération proportionnelle au temps travaillé
+
+Droits :
+- Mêmes droits que les travailleurs à temps plein (proportionnels)
+- Congés payés proportionnels
+- Protection sociale complète
+- Priorité pour un poste à temps plein
+
+5. CONTRAT DE TRAVAIL TEMPORAIRE (INTÉRIM)
+
+Définition :
+Contrat tripartite : travailleur, entreprise de travail temporaire, entreprise utilisatrice.
+
+Cas autorisés :
+- Remplacement temporaire
+- Accroissement temporaire d'activité
+- Travaux saisonniers
+
+Durée maximale :
+- Mission ne pouvant excéder la durée légale du CDD
+
+Particularités :
+- Deux contrats : un avec l'agence d'intérim, un de mise à disposition
+- Rémunération au moins égale à celle des salariés de l'entreprise utilisatrice
+- Interdiction pour remplacer un gréviste
+
+6. CONTRAT SIVP (Stage d'Initiation à la Vie Professionnelle)
+
+Définition :
+Programme d'insertion professionnelle pour les jeunes diplômés.
+
+Conditions :
+- Jeunes diplômés sans expérience
+- Durée : 1 à 2 ans
+- Prise en charge partielle par l'État
+
+Rémunération :
+- 150 dinars mensuels pris en charge par l'État
+- Complément possible de l'entreprise
+- Couverture sociale assurée
+
+Objectif :
+- Acquérir une première expérience professionnelle
+- Faciliter l'insertion dans le marché du travail
+
+7. CONTRAT KARAMA
+
+Définition :
+Programme d'aide à l'emploi pour les chômeurs de longue durée.
+
+Bénéficiaires :
+- Personnes sans emploi depuis au moins 1 an
+- Inscrits à l'ANETI
+
+Avantages pour l'employeur :
+- Prise en charge partielle du salaire par l'État
+- Exonération de charges sociales
+
+Durée :
+- 6 mois à 1 an
+- Possibilité de transformation en CDI
+
+CLAUSES IMPORTANTES DANS TOUT CONTRAT
+
+1. Période d'essai :
+- Maximum 6 mois pour les cadres
+- Maximum 3 mois pour les autres catégories
+- Renouvelable une seule fois
+
+2. Clause de non-concurrence :
+- Doit être limitée dans le temps et l'espace
+- Doit prévoir une contrepartie financière
+- Doit être justifiée par un intérêt légitime
+
+3. Clause de mobilité :
+- Possibilité de mutation géographique
+- Doit être précisée dans le contrat
+- Limites : ne doit pas bouleverser la vie personnelle
+
+4. Clause de confidentialité :
+- Protection des informations sensibles
+- Peut continuer après la fin du contrat
+- Doit être proportionnée
+
+CONSEILS PRATIQUES
+
+✓ Exigez toujours un contrat écrit
+✓ Lisez attentivement avant de signer
+✓ Vérifiez la conformité avec le Code du travail
+✓ Conservez une copie du contrat signé
+✓ En cas de doute, consultez un avocat ou l'inspection du travail
+
+Pour toute question spécifique, contactez :
+- Inspection du Travail : www.emploi.gov.tn
+- Ministère des Affaires Sociales : 71 844 466
